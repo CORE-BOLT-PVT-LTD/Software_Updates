@@ -1,0 +1,18 @@
+Architectures: all arm64 amd64
+Codename: stable
+Date: Wed, 09 Dec 2026 07:06:33 +0000
+Label: HyperEdge
+Origin: CORE BOLT
+Suite: stable
+MD5Sum:
+ fe236d71c982fbd1dbc918d8deeec63d              776 Packages
+ d0fe47f4bfe6a60596f1f8613fa97739              525 Packages.gz
+SHA1:
+ 4d8cc098a4f95f882e06b2af7d4fca0d0ca0f8a5              776 Packages
+ 7fb124b3ee0134eba354877c23e095af77844517              525 Packages.gz
+SHA256:
+ 5f0f6489c0402f6729aeee25371b7c955c115515d1e5a40da2925e94269ba4d7              776 Packages
+ c2410ef588271c37ab6f318ca4c8ea0b92120c5de0f1e87fc2a342267df492a5              525 Packages.gz
+SHA512:
+ a2c6559b535a2ac9e04110afa24e92b9e161baf3ff279caf552fc24d029bc19bacd427cb3b5d42b57cfde6fd7745cbff000b5958f99f1e84fe95d3371363bc8f              776 Packages
+ 80249c58d8d5ac9a0bbcbfaed65396a2da3df712559dda0eb8b43d72021c8b9961798273549a31c5e504bd79cafede9174b212bbe20c202b9cbc7da948d70d23              525 Packages.gz
