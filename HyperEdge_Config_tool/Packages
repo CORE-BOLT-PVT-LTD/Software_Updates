@@ -1,16 +1,16 @@
 Package: hyperedge-tool
 Architecture: all
-Version: 0.5.9
+Version: 0.6.0
 Priority: optional
 Section: admin
 Maintainer: CORE BOLT <support@localhost>
 Depends: python3 (>= 3.8), python3-tk, python3-yaml, openssh-client, iproute2, iputils-ping, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-x
-Filename: hyperedge-tool_0.5.9_all.deb
-Size: 270764
-MD5sum: f789f40a4a4a27d75fae086608d5d174
-SHA1: 0508b23ad94f81cdb4822c0591a69b4fe34f0ff5
-SHA256: 0a1e3a6c4a9076c4554dba917acccdd67f6ac12c4400cfd1658bbe080504a1b3
-SHA512: 36c911b61369ea5303b6981fbf6eea99cd915afc2c259e242221e3c6a0f0a9fc8c4e2b999cd535b3cfc6003c1f8f3ec78b9c03c46e0e072f1e28ae85368f3142
+Filename: hyperedge-tool_0.6.0_all.deb
+Size: 271928
+MD5sum: 124c88574f20b4bf83c44ca0abc7e068
+SHA1: 2534b97ffa6be3bf3b3e4b158c232837e4ef93fe
+SHA256: d07999bbf80cec5b6eb40a0c800884cd6e1444d88e6d0d4e24d2b226c032202f
+SHA512: 84127d8bcec18dcdf79a3bfe8c704d9bb582a015958b69264372dfddb579247195aaa634bf7ea1ec69e4457f1662f5775d1e5ec2ea6e9009e8b7b39d6ef99a40
 Description: HyperEdge 900DR configuration tool
  Runs on the Jetson and configures the TDA4 Wi-Fi and cameras.
 
